@@ -17823,6 +17823,7 @@ openaiassets.blob.core.windows.net
 openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
+openaimerge.com
 openamt.com
 openapiplatform.com
 openapiservice.com
@@ -19512,6 +19513,7 @@ qcmod.xyz
 qcomgeo2.com
 qctconnect.com
 qdiehzz7.me
+qgcmz.com
 qgirl.com.tw
 qi-gong.me
 qianbai.tw
@@ -20673,6 +20675,7 @@ seaporn.org
 search.aol.com
 search.com
 search.xxx
+searchgpt.com
 searchlightpictures.com
 searx.me
 seasidestory.tokyo
@@ -24945,6 +24948,7 @@ waa.tw
 waccas.com
 wadax.ne.jp
 waffle1999.com
+waifulabs.com
 waildberies.ru
 wainao.me
 waisongcha.com
@@ -25981,6 +25985,7 @@ xn--r8jwklh769h2mc880dk1o431a.com
 xn--r8jwklh769hk43amcfoyl3z3a.com
 xn--sgt856gbjl.cc
 xn--sjqr38j.com
+xn--tiq30f9x7a5ym3tz.com
 xn--tkry91n.com
 xn--u2u927b.com
 xn--ubt498knmf.com
