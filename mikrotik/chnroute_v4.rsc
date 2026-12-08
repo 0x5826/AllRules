@@ -885,6 +885,9 @@ add address=61.14.60.0/24 disabled=no list=chnroute_v4
 add address=61.14.212.0/22 disabled=no list=chnroute_v4
 add address=61.14.216.0/21 disabled=no list=chnroute_v4
 add address=61.14.240.0/21 disabled=no list=chnroute_v4
+add address=61.15.192.0/24 disabled=no list=chnroute_v4
+add address=61.15.194.0/23 disabled=no list=chnroute_v4
+add address=61.15.197.0/24 disabled=no list=chnroute_v4
 add address=61.28.0.0/17 disabled=no list=chnroute_v4
 add address=61.28.195.0/24 disabled=no list=chnroute_v4
 add address=61.28.196.0/24 disabled=no list=chnroute_v4
