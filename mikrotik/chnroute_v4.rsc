@@ -888,6 +888,7 @@ add address=61.14.240.0/21 disabled=no list=chnroute_v4
 add address=61.15.192.0/24 disabled=no list=chnroute_v4
 add address=61.15.194.0/23 disabled=no list=chnroute_v4
 add address=61.15.197.0/24 disabled=no list=chnroute_v4
+add address=61.18.222.0/23 disabled=no list=chnroute_v4
 add address=61.28.0.0/17 disabled=no list=chnroute_v4
 add address=61.28.195.0/24 disabled=no list=chnroute_v4
 add address=61.28.196.0/24 disabled=no list=chnroute_v4
@@ -2128,6 +2129,7 @@ add address=103.139.0.0/22 disabled=no list=chnroute_v4
 add address=103.139.22.0/23 disabled=no list=chnroute_v4
 add address=103.139.92.0/23 disabled=no list=chnroute_v4
 add address=103.139.130.16/28 disabled=no list=chnroute_v4
+add address=103.139.130.184/29 disabled=no list=chnroute_v4
 add address=103.139.130.200/29 disabled=no list=chnroute_v4
 add address=103.139.130.224/28 disabled=no list=chnroute_v4
 add address=103.139.131.0/29 disabled=no list=chnroute_v4
