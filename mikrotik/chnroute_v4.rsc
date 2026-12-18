@@ -2517,7 +2517,6 @@ add address=103.205.120.0/22 disabled=no list=chnroute_v4
 add address=103.205.136.0/22 disabled=no list=chnroute_v4
 add address=103.205.158.64/26 disabled=no list=chnroute_v4
 add address=103.205.158.128/25 disabled=no list=chnroute_v4
-add address=103.205.162.0/24 disabled=no list=chnroute_v4
 add address=103.205.188.0/22 disabled=no list=chnroute_v4
 add address=103.205.192.0/21 disabled=no list=chnroute_v4
 add address=103.205.200.0/22 disabled=no list=chnroute_v4
