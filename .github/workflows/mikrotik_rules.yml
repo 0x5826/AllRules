@@ -1,4 +1,4 @@
-name:  Update Chnroute Rules
+name: Update Chnroute Rules
 
 on:
   schedule:
@@ -6,9 +6,17 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'mikrotik/**'
-      - '.github/workflows/mikrotik_rules.yml'
+      - 'custom/**'
+      - 'build_chnroute.py'
       - 'mikrotik_init_chnroute.sh'
+      - '.github/workflows/mikrotik_rules.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chnroute-update
+  cancel-in-progress: false
 
 jobs:
   update-rules:
@@ -19,7 +27,7 @@ jobs:
 
       - name: 更新规则
         run: |
-            chmod +x ./mikrotik_init_chnroute.sh
+            chmod +x ./mikrotik_init_chnroute.sh ./build_chnroute.py
             ./mikrotik_init_chnroute.sh
 
       - name: 提交更改
@@ -27,19 +35,19 @@ jobs:
             git config --local user.email "github-actions[bot]@users.noreply.github.com"
             git config --local user.name "github-actions[bot]"
 
-            # 只检查 mikrotik 目录下的文件变化
-            if [[ -n "$(git status --porcelain mikrotik/)" ]]; then
-                git add mikrotik/
-                git commit -m "chore: 更新 Chnoute 规则 $(date '+%Y-%m-%d')"
+            if [[ -n "$(git status --porcelain mikrotik/ chnroute/)" ]]; then
+                git add mikrotik/ chnroute/
+                git commit -m "chore: 更新 Chnroute 规则 $(date '+%Y-%m-%d')"
                 git push
             else
                 echo "没有规则更新"
-                exit 0
             fi
 
       - name: 上传规则文件作为构件
         uses: actions/upload-artifact@v4
         with:
-            name: mikrotik_rules
-            path: mikrotik/*
+            name: chnroute_rules
+            path: |
+                mikrotik/*
+                chnroute/*
             retention-days: 7

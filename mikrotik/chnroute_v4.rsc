@@ -69,6 +69,11 @@ add address=14.192.76.0/22 disabled=no list=chnroute_v4
 add address=14.196.0.0/15 disabled=no list=chnroute_v4
 add address=14.204.0.0/15 disabled=no list=chnroute_v4
 add address=14.208.0.0/12 disabled=no list=chnroute_v4
+add address=17.57.144.0/22 disabled=no list=chnroute_v4
+add address=17.188.20.0/23 disabled=no list=chnroute_v4
+add address=17.188.128.0/18 disabled=no list=chnroute_v4
+add address=17.249.0.0/16 disabled=no list=chnroute_v4
+add address=17.252.0.0/16 disabled=no list=chnroute_v4
 add address=27.0.128.0/21 disabled=no list=chnroute_v4
 add address=27.0.160.0/21 disabled=no list=chnroute_v4
 add address=27.0.188.0/22 disabled=no list=chnroute_v4
@@ -243,9 +248,11 @@ add address=42.242.0.0/15 disabled=no list=chnroute_v4
 add address=42.244.0.0/14 disabled=no list=chnroute_v4
 add address=42.248.0.0/13 disabled=no list=chnroute_v4
 add address=43.0.0.0/10 disabled=no list=chnroute_v4
+add address=43.129.152.0/22 disabled=no list=chnroute_v4
 add address=43.136.0.0/13 disabled=no list=chnroute_v4
 add address=43.144.0.0/15 disabled=no list=chnroute_v4
 add address=43.148.0.0/14 disabled=no list=chnroute_v4
+add address=43.154.192.0/18 disabled=no list=chnroute_v4
 add address=43.176.0.0/12 disabled=no list=chnroute_v4
 add address=43.192.0.0/14 disabled=no list=chnroute_v4
 add address=43.196.0.0/15 disabled=no list=chnroute_v4
