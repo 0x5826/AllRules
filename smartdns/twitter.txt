@@ -1,5 +1,6 @@
 ads-twitter.com
 cms-twdigitalassets.com
+o30969.ingest.us.sentry.io
 periscope.tv
 pscp.tv
 tellapart.com
